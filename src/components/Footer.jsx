@@ -28,13 +28,11 @@ Your world of entertainment, all in one place.</p>
         <h5>Quick Links</h5>
         <Nav>
 
-         <Nav.Link href="/home and car details">Home and Car Details</Nav.Link>
+         <Nav.Link href="/homeandcardetails">Home and Car Details</Nav.Link>
 
-          <Nav.Link href="/luxury cars">Luxury Cars</Nav.Link>
+          <Nav.Link href="/luxurycars">Luxury Cars</Nav.Link>
 
-           <Nav.Link href="/vehicle prices">Vehicle Prices</Nav.Link>
-
-            <Nav.Link href="/cinema location">Cinema Location</Nav.Link>
+           <Nav.Link href="/vehicleprices">Vehicle Prices</Nav.Link>
 
              <Nav.Link href="/showtimes">Showtimes</Nav.Link>
 </Nav>
@@ -44,29 +42,29 @@ Your world of entertainment, all in one place.</p>
 <h5>Explore</h5>
 <Nav>
 <Nav.Link href="/about us">About us and services</Nav.Link>
-<Nav.Link href="/contact us">Contact us</Nav.Link>
-<Nav.Link href="/my account">My Account</Nav.Link>
-<Nav.Link href="/my bookings">My bookings</Nav.Link>
+<Nav.Link href="/contact us">Contact Us</Nav.Link>
+<Nav.Link href="/myaccount">My Account</Nav.Link>
+<Nav.Link href="/mybookings">My Bookings</Nav.Link>
 </Nav>
         </Col>
 
         <Col>
         <h5>Support</h5>
         <Nav>
-        <Nav.Link href="/help center in details">Help Center in Details</Nav.Link>
+        <Nav.Link href="/helpcenterindetails">Help Center in Details</Nav.Link>
 <Nav.Link href="/FAQs">FAQs</Nav.Link>
-<Nav.Link href="/booking assistance">Booking Assistance</Nav.Link>
-<Nav.Link href="/cancellation policy">Cancellation Policy</Nav.Link>
+<Nav.Link href="/bookingassistance">Booking Assistance</Nav.Link>
+<Nav.Link href="/cancellationpolicy">Cancellation Policy</Nav.Link>
 </Nav>
         </Col>
 
         <Col>
         <h5>Follow us</h5>
         <Nav>
-        <Nav.Link href="/facebook"><i class="fa-brands fa-facebook"></i>Facebook</Nav.Link>
-<Nav.Link href="/instagram"><i class="fa-brands fa-instagram"></i>Instagram</Nav.Link>
-<Nav.Link href="/x(twitter)"><i class="fa-brands fa-x-twitter"></i>X(Twitter)</Nav.Link>
-<Nav.Link href="/Youtube"><i class="fa-brands fa-youtube"></i>Youtube</Nav.Link>
+        <Nav.Link href="https://www.facebook.com/PaganiAutomobili/" target=''><i class="fa-brands fa-facebook"></i>Facebook</Nav.Link>
+<Nav.Link href="https://www.instagram.com/paganiautomobili/?hl=en" target=''><i class="fa-brands fa-instagram"></i>Instagram</Nav.Link>
+<Nav.Link href="https://x.com/PaganiAuto" target=''><i class="fa-brands fa-x-twitter"></i>X(Twitter)</Nav.Link>
+<Nav.Link href="https://www.youtube.com/user/PaganiAutomobili" target=''><i class="fa-brands fa-youtube"></i>Youtube</Nav.Link>
 </Nav>
         </Col>
         
@@ -86,7 +84,7 @@ Your world of entertainment, all in one place.</p>
         <Form.Control type="email" placeholder="name@example.com" />
       </Form.Group>
 
-      <Button type='button' style={{backgroundColor: 'goldenrod', color: 'black', whiteSpace:'nowrap'}}>Subscribe</Button>
+      <Button type='button' style={{backgroundColor: 'red', color: 'white', whiteSpace:'nowrap'}}>Subscribe</Button>
     </Form>
     
         </Col>
